@@ -1,0 +1,110 @@
+/* Layout for info row (WhyContribute and Testimonial side by side) */
+.info-row {
+  display: flex;
+  gap: var(--spacing-xl);
+  align-items: stretch;
+  padding: var(--spacing-xl);
+  margin-bottom: var(--spacing-xxs);
+}
+
+.info-col.why-contribute-col {
+  flex: 2 1 0;
+  min-width: 0;
+}
+
+.info-col.testimonial-col {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+@media (max-width: 1024px) {
+  .info-row {
+    flex-direction: column;
+    padding: var(--spacing-lg);
+  }
+}
+
+/* Layout for main content and top row arrangement */
+.main-content {
+  padding: var(--spacing-xl);
+  padding-top: var(--spacing-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.top-row {
+  display: flex;
+  gap: var(--spacing-xl);
+  align-items: left;
+}
+
+.top-col {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+@media (max-width: 960px) {
+  .top-row {
+    flex-direction: column;
+  }
+}
+
+/* Main App Container Styles */
+
+.app {
+  min-height: 100vh;
+  background: var(--background);
+  /* padding: var(--spacing-lg); */
+}
+
+.app-container {
+  margin: 0 auto;
+  background: transparent;
+  box-shadow: none;
+  overflow: hidden;
+}
+
+/* Header Styles */
+.app-header {
+  background: var(--primary-color);
+  color: white;
+  padding: var(--spacing-xl);
+  text-align: left;
+}
+
+.app-header h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: var(--spacing-xs);
+  letter-spacing: -0.02em;
+}
+
+.app-header .subtitle {
+  font-size: 1.5rem;
+  opacity: 0.95;
+  font-weight: 400;
+}
+
+/* Main Content Area - styles already defined above */
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .app {
+    padding: var(--spacing-sm);
+  }
+
+  .app-header {
+    padding: var(--spacing-lg);
+  }
+
+  .app-header h1 {
+    font-size: 2rem;
+  }
+
+  .main-content {
+    padding: var(--spacing-lg);
+    gap: var(--spacing-lg);
+  }
+}
+

@@ -1,0 +1,78 @@
+/* Testimonial Component Styles */
+
+.testimonial {
+  /* Padding handled by parent container */
+}
+
+.testimonial-box {
+  position: relative;
+  background: var(--primary-light);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xl);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  min-height: 100%;
+}
+
+/* Large stylized quotation marks positioned behind text */
+.quote-mark {
+  position: absolute;
+  font-size: 30rem;
+  font-weight: 700;
+  line-height: 1;
+  color: white;
+  opacity: 0.4;
+  font-family: Alegreya, serif;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.quote-mark-left {
+  top: -2rem;
+  left: -1rem;
+  transform: rotate(-5deg);
+}
+
+/* Content positioned over the quote marks */
+.testimonial-content {
+  position: relative;
+  z-index: 1;
+}
+
+.testimonial-text {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--text-primary);
+  margin: 0 0 var(--spacing-md) 0;
+  padding-left: var(--spacing-md);
+  position: relative;
+  z-index: 2;
+}
+
+.testimonial-author {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  font-style: italic;
+  margin: 0;
+  padding-left: var(--spacing-md);
+  position: relative;
+  z-index: 2;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .quote-mark {
+    font-size: 12rem;
+  }
+  
+  .testimonial-text {
+    font-size: 1rem;
+    padding-left: var(--spacing-xs);
+  }
+  
+  .testimonial-author {
+    padding-left: var(--spacing-xs);
+  }
+}
+
